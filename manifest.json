@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dessection.power",
+  "name": "Battery & Charge Limit",
+  "version": "1.0.0",
+  "author": "Dessection",
+  "description": "Omarchy power panel with quick 60%, 80%, and 100% battery charge limit controls",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Battery & Charge Limit",
+    "description": "Omarchy power panel with quick 60%, 80%, and 100% battery charge limit controls",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.power"
+  }
+}
