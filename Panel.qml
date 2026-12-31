@@ -166,6 +166,11 @@ Panel {
 
   function setProfile(profile) {
     if (!profile || actionProc.running) return
+    // Reflect the chosen profile immediately; on failure or daemon change, the
+    // exit/reactive handlers reconcile back to the true active profile.
+    activeProfile = profile
+    var idx = profiles.indexOf(profile)
+    if (idx >= 0) profileIndex = idx
     actionProc.command = ["omarchy-powerprofiles-set", root.discharging ? "battery" : "ac", profile]
     actionProc.running = true
   }
